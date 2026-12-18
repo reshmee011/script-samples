@@ -1,0 +1,58 @@
+[
+  {
+    "name": "spo-sites-ubb",
+    "source": "pnp",
+    "title": "SharePoint site Usage Based Billing settings",
+    "shortDescription": "SharePoint site Usage Based Billing settings.",
+    "url": "https://pnp.github.io/script-samples/spo-sites-ubb/README.html",
+    "longDescription": [
+      "SharePoint site Usage Based Billing settings."
+    ],
+    "creationDateTime": "2026-12-18",
+    "updateDateTime": "2026-12-18",
+    "products": [
+      "SharePoint",
+      "Copilot",
+      "FinOps"
+    ],
+    "metadata": [
+      {
+        "key": "PNP-POWERSHELL",
+        "value": "3.5.0"
+      }
+    ],
+    "categories": [
+      "Report",
+      "FinOps"
+    ],
+    "tags": [
+      "modern",
+      "Connect-PnPOnline",
+      "Get-PnPTenantSite",
+      "Invoke-PnPSPRestMethod"
+    ],
+    "thumbnails": [
+      {
+        "type": "image",
+        "order": 100,
+        "url": "https://raw.githubusercontent.com/pnp/script-samples/main/scripts/spo-sites-ubb/assets/preview.png",
+        "alt": "Preview of the sample UBB settings"
+      }
+    ],
+    "authors": [
+      {
+        "gitHubAccount": "reshmee011",
+        "company": "",
+        "pictureUrl": "https://avatars.githubusercontent.com/u/7693852?v=4",
+        "name": "Reshmee Auckloo"
+      }
+    ],
+    "references": [
+      {
+        "name": "Want to learn more about PnP PowerShell and the cmdlets",
+        "description": "Check out the PnP PowerShell site to get started and for the reference to the cmdlets.",
+        "url": "https://aka.ms/pnp/powershell"
+      }
+    ]
+  }
+]
